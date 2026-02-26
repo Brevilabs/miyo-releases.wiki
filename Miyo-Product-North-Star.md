@@ -11,8 +11,8 @@ Generate a *miyo.md* file like claude.md, with "claude insight"-like content. Th
 ## Unified chat history hub
 - Copilot chat history from vault
 - ChatGPT chat history export -> miyo.md insight
-- ChatGPT / Claude app MCP call to write to miyo (on new chat?)
-- Claude Code / OpenCode hook at `/quit` and `/new, /clear` (?)
+- ChatGPT / Claude app MCP call to write to miyo that ensures all chats after miyo installation are saved to miyo's local folder (when to call?)
+- Claude Code hook at `/quit` and `/new, /clear` (?)
 
 ## Efficient and effective memory recall
 Use progressive disclosure in an OpenViking style, with L0 L1 L2 memory.
