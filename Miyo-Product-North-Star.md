@@ -15,6 +15,6 @@ Generate a *miyo.md* file like claude.md, with "claude insight"-like content. Th
 - Claude Code hook at `/quit` and `/new, /clear` (?)
 
 ## Efficient and effective memory recall
-Use progressive disclosure in an OpenViking style, with L0 L1 L2 memory.
+Use progressive disclosure [OpenViking](https://github.com/volcengine/OpenViking) style, with L0 L1 L2 memory.
 
 - Chat history and knowledge base content should be separate. Memory recall should be hierarchical and focus on chat history.
